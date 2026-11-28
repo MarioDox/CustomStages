@@ -1,0 +1,162 @@
+tornado_spawnTimeMin
+Default (Float): 160 (0x43200000)
+	/EndDescription
+0
+
+tornado_spawnTimeMax
+Default (Float): 280 (0x438C0000)
+	/EndDescription
+0
+
+tornado_spawnAnimDuration
+Default (Float): 80 (0x42A00000)
+	/EndDescription
+0
+
+tornado_durationMin
+Default (Float): 520 (0x44020000)
+	/EndDescription
+0
+
+tornado_durationMax
+Default (Float): 1120 (0x448C0000)
+	/EndDescription
+0
+
+tornado_speedUpTimerMin
+Default (Float): 180 (0x43340000)
+	/EndDescription
+0
+
+tornado_speedUpTimerMax
+Default (Float): 300 (0x43960000)
+	/EndDescription
+0
+
+tornado_speedUpChance
+Default (Float): 0.2 (0x3E4CCCCD)
+	/EndDescription
+0
+
+tornado_speedUpDurationMin
+Default (Float): 300 (0x43960000)
+	/EndDescription
+0
+
+tornado_speedUpDurationMax
+Default (Float): 480 (0x43F00000)
+	/EndDescription
+0
+
+tornado_travelSpeed
+Default (Float): 0.15 (0x3E19999A)
+	/EndDescription
+0
+
+tornado_travelSpeedUp
+Default (Float): 0.5 (0x3F000000)
+	/EndDescription
+0
+
+tornado_turnDuration
+Default (Float): 120 (0x42F00000)
+	/EndDescription
+0
+
+tornado_disappearAnimDuration
+Default (Float): 32 (0x42000000)
+	/EndDescription
+0
+
+tornado_areaOffsetPosX
+Default (Float): 0 (0x00000000)
+	/EndDescription
+0
+
+tornado_areaOffsetPosY
+Default (Float): 10 (0x41200000)
+	/EndDescription
+0
+
+tornado_areaRangeX
+Default (Float): 15 (0x41700000)
+	/EndDescription
+0
+
+tornado_areaRangeY
+Default (Float): 20 (0x41A00000)
+	/EndDescription
+0
+
+tornado_detectZoneHeight
+Default (Float): 25 (0x41C80000)
+The height of the zone of the current floor to detect players for the speed boost.
+	/EndDescription
+0
+
+tornado_pickupDuration
+Default (Float): 60 (0x42700000)
+	/EndDescription
+0
+
+tornado_pickupCooldown
+Default (Float): 45 (0x42340000)
+	/EndDescription
+0
+
+tornado_wiggleOffsetX
+Default (Float): 5 (0x40A00000)
+	/EndDescription
+0
+
+tornado_wiggleHeightMax
+Default (Float): 10 (0x41200000)
+	/EndDescription
+0
+
+tornado_wiggleHeightReduction
+Default (Float): 5 (0x40A00000)
+	/EndDescription
+0
+
+tornado_launchBaseSpeed
+Default (Float): 4.5 (0x40900000)
+	/EndDescription
+0
+
+tornado_launchDamageIncreaseRequirement
+Default (Float): 20 (0x41A00000)
+The tornado launch doesn't use normal knockback, instead will increase its value for every percent defined here.
+(Example: 20, 19 will get no bonus, 20 and 21 will get 1 bonus, 40 will get 2 bonuses, etc.)
+	/EndDescription
+0
+
+tornado_launchDamageIncrease
+Default (Float): 0.4 (0x3ECCCCCD)
+The speed increase gained for each percent threshold.
+	/EndDescription
+0
+
+tornado_launchTerminalVelMult
+Default (Float): 0.75 (0x3F400000)
+Terminal Speed * [this value] is added to the knockback to compensate for faster falling speeds.
+	/EndDescription
+0
+
+tornado_launchDamage
+Default (Float): 14 (0x41600000)
+	/EndDescription
+0
+
+tornado_GFXFrames
+Default (Float): 15 (0x41700000)
+	/EndDescription
+0
+
+tornado_GFXType
+Default (Int): 0 (0x00000000)
+If 0, Single: Only GFX ID 0x640001 spawned at the start. Needs to loop infinitely.
+If 1, Multiple: GFX ID 0x640001, 0x640002 & 0x640003 are used for start, loop and end respectively.
+If 2, Single w/ GFX Index: uses only GFX ID 0x640001 with GFX Index 0,1 and 2 for the animations.
+	/EndDescription
+0
