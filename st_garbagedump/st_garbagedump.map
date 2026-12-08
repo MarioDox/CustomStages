@@ -1,0 +1,586 @@
+Link map of _prolog
+>>> SYMBOL NOT FOUND: _savegpr_27
+>>> SYMBOL NOT FOUND: __nw__FUlQ25Heaps8HeapType
+>>> SYMBOL NOT FOUND: __ct__8grMadeinFPCc
+>>> SYMBOL NOT FOUND: PlayPolicy_Onetime__Q24nw4r3g3dFfff
+>>> SYMBOL NOT FOUND: PlayPolicy_Loop__Q24nw4r3g3dFfff
+>>> SYMBOL NOT FOUND: processDefault__6gfTaskFv
+>>> SYMBOL NOT FOUND: processBegin__6gfTaskFv
+>>> SYMBOL NOT FOUND: processAnim__6GroundFv
+>>> SYMBOL NOT FOUND: processUpdate__10grYakumonoFv
+>>> SYMBOL NOT FOUND: processPreMapCorrection__6gfTaskFv
+>>> SYMBOL NOT FOUND: processMapCorrection__6gfTaskFv
+>>> SYMBOL NOT FOUND: processFixPosition__6gfTaskFv
+>>> SYMBOL NOT FOUND: processPreCollision__6gfTaskFv
+>>> SYMBOL NOT FOUND: processCollision__6gfTaskFv
+>>> SYMBOL NOT FOUND: processCatch__6gfTaskFv
+>>> SYMBOL NOT FOUND: processHit__6gfTaskFv
+>>> SYMBOL NOT FOUND: processCamera__6gfTaskFv
+>>> SYMBOL NOT FOUND: processFixCamera__6gfTaskFv
+>>> SYMBOL NOT FOUND: processEffect__6gfTaskFv
+>>> SYMBOL NOT FOUND: processGameProc__6GroundFv
+>>> SYMBOL NOT FOUND: processEnd__6gfTaskFv
+>>> SYMBOL NOT FOUND: renderPre__6GroundFv
+>>> SYMBOL NOT FOUND: renderOpa__6gfTaskFv
+>>> SYMBOL NOT FOUND: renderXlu__6gfTaskFv
+>>> SYMBOL NOT FOUND: processDebug__6gfTaskFv
+>>> SYMBOL NOT FOUND: renderDebug__9grGimmickFv
+>>> SYMBOL NOT FOUND: init__6gfTaskFv
+>>> SYMBOL NOT FOUND: __dt__14snd3DGeneratorFv
+>>> SYMBOL NOT FOUND: __dt__8grMadeinFv
+>>> SYMBOL NOT FOUND: __dl__FPv
+>>> SYMBOL NOT FOUND: _savegpr_25
+>>> SYMBOL NOT FOUND: update__9grGimmickFf
+>>> SYMBOL NOT FOUND: getTask__6gfTaskFi
+>>> SYMBOL NOT FOUND: __dynamic_cast
+>>> SYMBOL NOT FOUND: isEndEntity__8grMadeinFv
+>>> SYMBOL NOT FOUND: randf__Fv
+>>> SYMBOL NOT FOUND: setMotion__8grMadeinFUl
+>>> SYMBOL NOT FOUND: setPos__14snd3DGeneratorFP5Vec3f
+>>> SYMBOL NOT FOUND: randi__Fl
+>>> SYMBOL NOT FOUND: playSE__14snd3DGeneratorF5SndIDiii
+>>> SYMBOL NOT FOUND: g_ecMgr
+>>> SYMBOL NOT FOUND: killEffect__5ecMgrFUlUlUl
+>>> SYMBOL NOT FOUND: _restgpr_25
+>>> SYMBOL NOT FOUND: loadGroundData__6GroundFQ34nw4r3g3d7ResFileUlQ211gfSceneRoot9LayerType
+>>> SYMBOL NOT FOUND: bindData__9grGimmickFP9gfArchive
+>>> SYMBOL NOT FOUND: setupMelee__6GroundFv
+>>> SYMBOL NOT FOUND: setVisibility__6GroundFUl
+>>> SYMBOL NOT FOUND: setVisibilityByClipping__6GroundFUl
+>>> SYMBOL NOT FOUND: setVisibilityAttachedEffect__9grGimmickFUl
+>>> SYMBOL NOT FOUND: receiveCollMsg__6GroundFiP12grCollStatusP16grCollisionJoint
+>>> SYMBOL NOT FOUND: receiveCollMsg_Landing__8grMadeinFP12grCollStatusP16grCollisionJointb
+>>> SYMBOL NOT FOUND: receiveCollMsg_Heading__6GroundFP12grCollStatusP16grCollisionJointb
+>>> SYMBOL NOT FOUND: fabsf
+>>> SYMBOL NOT FOUND: receiveCollMsg_Attack__6GroundFP12grCollStatusP16grCollisionJoint
+>>> SYMBOL NOT FOUND: unloadData__6GroundFv
+>>> SYMBOL NOT FOUND: GetResMdlNumEntries__Q34nw4r3g3d7ResFileCFv
+>>> SYMBOL NOT FOUND: startup__8grMadeinFP9gfArchiveUlQ211gfSceneRoot9LayerType
+>>> SYMBOL NOT FOUND: setNode__9grGimmickFv
+>>> SYMBOL NOT FOUND: getNodeIndex__6GroundFUlPCc
+>>> SYMBOL NOT FOUND: getNodePosition__6GroundFP5Vec3fUlUl
+>>> SYMBOL NOT FOUND: getNodePosition__6GroundFP5Vec3fUlPCc
+>>> SYMBOL NOT FOUND: getNodeMatrix__6GroundFP6MatrixUlUl
+>>> SYMBOL NOT FOUND: getNodeMatrix__6GroundFP6MatrixUlPCc
+>>> SYMBOL NOT FOUND: setNodeVisibility__6GroundFbUlUlbb
+>>> SYMBOL NOT FOUND: setNodeVisibility__6GroundFbUlPCcbb
+>>> SYMBOL NOT FOUND: setNodeVisibilityAll__6GroundFbUl
+>>> SYMBOL NOT FOUND: isNodeVisible__6GroundFUlUl
+>>> SYMBOL NOT FOUND: setNodeCollision__6GroundFbUlUlb
+>>> SYMBOL NOT FOUND: setNodeCollision__6GroundFbUlPCcb
+>>> SYMBOL NOT FOUND: getNodeScale__6GroundFP5Vec3fUlUl
+>>> SYMBOL NOT FOUND: getNodeScale__6GroundFP5Vec3fUlPCc
+>>> SYMBOL NOT FOUND: setValid__10grYakumonoFUl
+>>> SYMBOL NOT FOUND: setValidAttachedEffect__10grYakumonoFUl
+>>> SYMBOL NOT FOUND: setMotionRatio__9grGimmickFf
+>>> SYMBOL NOT FOUND: setMotionFrame__6GroundFfUl
+>>> SYMBOL NOT FOUND: getMotionFrame__6GroundFUl
+>>> SYMBOL NOT FOUND: setMotionLoop__6GroundFbUl
+>>> SYMBOL NOT FOUND: setMatAlphaMul__6GroundFUlUl
+>>> SYMBOL NOT FOUND: setMatAlpha__6GroundFUlUl
+>>> SYMBOL NOT FOUND: updateG3dProcCalcWorld__6GroundFv
+>>> SYMBOL NOT FOUND: preExit__10grYakumonoFv
+>>> SYMBOL NOT FOUND: invalidatedByCameraClipping__9grGimmickFv
+>>> SYMBOL NOT FOUND: setTransparencyFlag__9grGimmickFc
+>>> SYMBOL NOT FOUND: updateCallback__9grGimmickFUl
+>>> SYMBOL NOT FOUND: fixedPosition__9grGimmickFf
+>>> SYMBOL NOT FOUND: setTgtNode__8grMadeinFPCc
+>>> SYMBOL NOT FOUND: getTgtNode__8grMadeinFv
+>>> SYMBOL NOT FOUND: changeNodeAnim__9grGimmickFUlUl
+>>> SYMBOL NOT FOUND: createFadeVisibleProduction__9grGimmickFf
+>>> SYMBOL NOT FOUND: createSoundEffectVisibleProductionForExcel__9grGimmickFUlUlUl
+>>> SYMBOL NOT FOUND: createEffectVisibleProductionForExcel__9grGimmickFPQ29grGimmick16SimpleEffectDataPUlPP19grVisibleProduction
+>>> SYMBOL NOT FOUND: setSimpleEffectVisibleProduction__9grGimmickFv
+>>> SYMBOL NOT FOUND: dbDispInvalidatedByCameraClippingSphere__9grGimmickFv
+>>> SYMBOL NOT FOUND: setTransparency__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: onDamage__8grMadeinFiP8soDamageP20soDamageAttackerInfo
+>>> SYMBOL NOT FOUND: onInflict__10grYakumonoFP14soCollisionLogUlf
+>>> SYMBOL NOT FOUND: onInflictEach__8grMadeinFP14soCollisionLogf
+>>> SYMBOL NOT FOUND: onGimmickEvent__10grYakumonoFP18soGimmickEventArgsPi
+>>> SYMBOL NOT FOUND: enableYakumono__10grYakumonoFUl
+>>> SYMBOL NOT FOUND: disableYakumono__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: enableHit__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: disableHit__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: disableAttack__10grYakumonoFUl
+>>> SYMBOL NOT FOUND: enableArea__10grYakumonoFv
+>>> SYMBOL NOT FOUND: disableArea__10grYakumonoFv
+>>> SYMBOL NOT FOUND: setSleepArea__10grYakumonoFb
+>>> SYMBOL NOT FOUND: setTeamYakumonoOwnerId__10grYakumonoFUl
+>>> SYMBOL NOT FOUND: setTeamYakumono__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: getTeamYakumono__10grYakumonoFPi
+>>> SYMBOL NOT FOUND: setOffsetAttack__10grYakumonoFP5Vec3fi
+>>> SYMBOL NOT FOUND: setAreaGimmick__10grYakumonoFP10soAreaDataP19soSet<10soAreaData>P10ykAreaDatab
+>>> SYMBOL NOT FOUND: setAttackGimmick__10grYakumonoFiiUlPQ29grGimmick10AttackDataPQ29grGimmick13AttackDetails
+>>> SYMBOL NOT FOUND: setSoCollisionAttackData__10grYakumonoFP21soCollisionAttackDataPQ29grGimmick10AttackDataPQ29grGimmick13AttackDetails
+>>> SYMBOL NOT FOUND: setAttackGimmickDetails__10grYakumonoFP21soCollisionAttackDataffffiP5Vec3fiiiiUlUlUlbUlQ221soCollisionAttackData9AttributeQ221soCollisionAttackData10SoundLevelQ221soCollisionAttackData14SoundAttributebbbbbbUlUlbbbQ221soCollisionAttackData7LrCheckbbbbbQ221soCollisionAttackData6Regionb
+>>> SYMBOL NOT FOUND: isEnableAttackPersonAttacked__10grYakumonoFUlUlUl
+>>> SYMBOL NOT FOUND: isEnableAttackAttribute__10grYakumonoFUlUl
+>>> SYMBOL NOT FOUND: setPos__9grGimmickFP5Vec3f
+>>> SYMBOL NOT FOUND: __ct__14snd3DGeneratorFv
+>>> SYMBOL NOT FOUND: __memfill
+>>> SYMBOL NOT FOUND: makeCalcuCallback__9grGimmickFUlQ25Heaps8HeapType
+>>> SYMBOL NOT FOUND: setCalcuCallbackRoot__9grGimmickFUl
+>>> SYMBOL NOT FOUND: _restgpr_27
+>>> SYMBOL NOT FOUND: update__8grMadeinFf
+>>> SYMBOL NOT FOUND: getPos__9grGimmickFv
+>>> SYMBOL NOT FOUND: setSleepAttack__10grYakumonoFb
+>>> SYMBOL NOT FOUND: g_aiMgr
+>>> SYMBOL NOT FOUND: setDangerZone__5aiMgrFP5Vec2fP5Vec2fibb
+>>> SYMBOL NOT FOUND: setEffect__5ecMgrF4EfIDPC5Vec3fPC5Vec3fPC5Vec3f
+>>> SYMBOL NOT FOUND: cmReqQuake__FQ27cmQuake9AmplitudeP5Vec3f
+>>> SYMBOL NOT FOUND: delDangerZone__5aiMgrFi
+>>> SYMBOL NOT FOUND: deleteAttackPoint__8grMadeinFv
+>>> SYMBOL NOT FOUND: endEntity__8grMadeinFv
+>>> SYMBOL NOT FOUND: receiveCollMsg_Wall__6GroundFP12grCollStatusP16grCollisionJointb
+>>> SYMBOL NOT FOUND: initializeEntity__8grMadeinFv
+>>> SYMBOL NOT FOUND: startEntity__8grMadeinFv
+>>> SYMBOL NOT FOUND: setAttack__8grMadeinFfP5Vec3f
+>>> SYMBOL NOT FOUND: getOverwriteAttackData__8grMadeinFv
+>>> SYMBOL NOT FOUND: createAttackPointNormal__8grMadeinFP21soCollisionAttackData
+>>> SYMBOL NOT FOUND: processBegin__7stMeleeFv
+>>> SYMBOL NOT FOUND: processAnim__5StageFv
+>>> SYMBOL NOT FOUND: processUpdate__7stMeleeFv
+>>> SYMBOL NOT FOUND: processMapCorrection__5StageFv
+>>> SYMBOL NOT FOUND: processFixCamera__5StageFv
+>>> SYMBOL NOT FOUND: processGameProc__6gfTaskFv
+>>> SYMBOL NOT FOUND: processEnd__5StageFv
+>>> SYMBOL NOT FOUND: renderPre__5StageFv
+>>> SYMBOL NOT FOUND: renderDebug__5StageFv
+>>> SYMBOL NOT FOUND: releaseArchive__15stCommonGimmickFv
+>>> SYMBOL NOT FOUND: __dt__7stMeleeFv
+>>> SYMBOL NOT FOUND: testStageParamInit__5StageFP9gfArchivei
+>>> SYMBOL NOT FOUND: testStageDataInit__5StageFP9gfArchiveii
+>>> SYMBOL NOT FOUND: addGround__5StageFP6Ground
+>>> SYMBOL NOT FOUND: createCollision__5StageFP9gfArchiveiP6Ground
+>>> SYMBOL NOT FOUND: getData__9gfArchiveF11ARCNodeTypeiUs
+>>> SYMBOL NOT FOUND: createStagePositions__5StageFv
+>>> SYMBOL NOT FOUND: createStagePositions__5StageFPQ34nw4r3g3d7ResFile
+>>> SYMBOL NOT FOUND: playSeBasic__7stMeleeF5SndIDf
+>>> SYMBOL NOT FOUND: loadStageAttrParam__5StageFP9gfArchivei
+>>> SYMBOL NOT FOUND: registScnAnim__5StageFPQ34nw4r3g3d11ResFileDataUl
+>>> SYMBOL NOT FOUND: initPosPokeTrainer__5StageFii
+>>> SYMBOL NOT FOUND: createObjPokeTrainer__5StageFP9gfArchiveiPCcP5Vec3fP5Vec3f
+>>> SYMBOL NOT FOUND: getItemPac__5StageFPP9gfArchivePP9gfArchive6itKindiPP9gfArchivePP21itCustomizerInterface
+>>> SYMBOL NOT FOUND: getItemGenPac__7stMeleeFPP9gfArchive
+>>> SYMBOL NOT FOUND: getItemPacEnemyFigure__5StageFPP9gfArchive
+>>> SYMBOL NOT FOUND: getEnemyPac__5StageFPP9gfArchivePP9gfArchivePP9gfArchivePP9gfArchive6emKind
+>>> SYMBOL NOT FOUND: getAdvRadarData__5StageFPP9gfArchivePP9gfArchive
+>>> SYMBOL NOT FOUND: initializeStage__5StageFv
+>>> SYMBOL NOT FOUND: closeStage__5StageFv
+>>> SYMBOL NOT FOUND: renderDebugPositions__5StageFv
+>>> SYMBOL NOT FOUND: process__5StageFv
+>>> SYMBOL NOT FOUND: updateStagePositions__5StageFv
+>>> SYMBOL NOT FOUND: debugCollision__5StageFv
+>>> SYMBOL NOT FOUND: getZoneLightSetIndex__5StageFv
+>>> SYMBOL NOT FOUND: clearCameraParam__5StageFv
+>>> SYMBOL NOT FOUND: initCameraParam__5StageFv
+>>> SYMBOL NOT FOUND: startLoadLocalData__5StageFv
+>>> SYMBOL NOT FOUND: isLoadLocalData__5StageFv
+>>> SYMBOL NOT FOUND: entryLocalData__5StageFv
+>>> SYMBOL NOT FOUND: removeLocalData__5StageFv
+>>> SYMBOL NOT FOUND: getFighterStartPos__7stMeleeFP5Vec3fi
+>>> SYMBOL NOT FOUND: getFighterReStartPos__7stMeleeFP5Vec3fi
+>>> SYMBOL NOT FOUND: getPokeTrainerStartPos__5StageFP5Vec3fUl
+>>> SYMBOL NOT FOUND: getItemPosCount__5StageFv
+>>> SYMBOL NOT FOUND: getItemPos__5StageFP5Vec3fP5Vec3fUl
+>>> SYMBOL NOT FOUND: getRandItemPos__5StageFP5Vec3f
+>>> SYMBOL NOT FOUND: getKirifudaPos__5StageFP5Vec3fUl
+>>> SYMBOL NOT FOUND: getKirifudaAngle__5StageFUl
+>>> SYMBOL NOT FOUND: getKirifudaScale__5StageFP5Vec3fUl
+>>> SYMBOL NOT FOUND: getKirifudaModelType__5StageFUl
+>>> SYMBOL NOT FOUND: getPokeTrainerPosCount__5StageFv
+>>> SYMBOL NOT FOUND: getPokeTrainerPos__5StageFP5Vec3fP5Vec3fUl
+>>> SYMBOL NOT FOUND: getFighterDeadEffectSizeRate__5StageFv
+>>> SYMBOL NOT FOUND: getEnemyDeadEffectSizeRate__5StageFv
+>>> SYMBOL NOT FOUND: getEnableZ__5StageFv
+>>> SYMBOL NOT FOUND: isEnd__5StageFv
+>>> SYMBOL NOT FOUND: isEventEnd__5StageFiPiPi
+>>> SYMBOL NOT FOUND: enableDevil__5StageFv
+>>> SYMBOL NOT FOUND: disableDevil__5StageFv
+>>> SYMBOL NOT FOUND: isDevil__5StageFv
+>>> SYMBOL NOT FOUND: setDevilScrool__5StageFff
+>>> SYMBOL NOT FOUND: getLucarioFinalTechniquePosition__5StageFP5Vec3f
+>>> SYMBOL NOT FOUND: startAppear__5StageFv
+>>> SYMBOL NOT FOUND: setAppearKind__5StageFUc
+>>> SYMBOL NOT FOUND: endAppear__5StageFv
+>>> SYMBOL NOT FOUND: getAppearTask__5StageFv
+>>> SYMBOL NOT FOUND: forceStopAppear__5StageFv
+>>> SYMBOL NOT FOUND: setMotionRatio__5StageFff
+>>> SYMBOL NOT FOUND: saveMotionRatio__5StageFi
+>>> SYMBOL NOT FOUND: restoreMotionRatio__5StageFi
+>>> SYMBOL NOT FOUND: setMotionSubRatio__5StageFff
+>>> SYMBOL NOT FOUND: saveMotionSubRatio__5StageFi
+>>> SYMBOL NOT FOUND: restoreMotionSubRatio__5StageFi
+>>> SYMBOL NOT FOUND: isAppear__5StageFv
+>>> SYMBOL NOT FOUND: isStartAppearTimming__5StageFv
+>>> SYMBOL NOT FOUND: getMadeinAiData__5StageFv
+>>> SYMBOL NOT FOUND: getBamperVector__5StageFP5Vec3f
+>>> SYMBOL NOT FOUND: notifyEventInfoReady__5StageFv
+>>> SYMBOL NOT FOUND: getDestroyBossParamCommon__5StageFUlii
+>>> SYMBOL NOT FOUND: stAdventureEventGetItem__5StageFi6itKindiii
+>>> SYMBOL NOT FOUND: setStageOutEffectInit__5StageFv
+>>> SYMBOL NOT FOUND: setStageInEffectInit__5StageFv
+>>> SYMBOL NOT FOUND: getZoneState__5StageFv
+>>> SYMBOL NOT FOUND: getZonePos__5StageFP5Vec3f
+>>> SYMBOL NOT FOUND: getMagmaHeight__5StageFv
+>>> SYMBOL NOT FOUND: getAcidHeight__5StageFv
+>>> SYMBOL NOT FOUND: getIteamDropStatus__5StageFv
+>>> SYMBOL NOT FOUND: createWind2ndOnly__7stMeleeFv
+>>> SYMBOL NOT FOUND: updateWind2ndOnly__7stMeleeFv
+>>> SYMBOL NOT FOUND: setVision__5StageFUc
+>>> SYMBOL NOT FOUND: update__7stMeleeFf
+>>> SYMBOL NOT FOUND: setCameraLimitRange__7stMeleeFffff
+>>> SYMBOL NOT FOUND: resetCameraLimitRange__7stMeleeFv
+>>> SYMBOL NOT FOUND: checkChangeScene__7stMeleeFv
+>>> SYMBOL NOT FOUND: resetChangeScene__7stMeleeFv
+>>> SYMBOL NOT FOUND: setChangeSceneNumber__7stMeleeFl
+>>> SYMBOL NOT FOUND: __ct__10grYakumonoFPCc
+>>> SYMBOL NOT FOUND: setClassInfo__11stClassInfoFQ26Stages11srStageKindP11stClassInfo
+>>> SYMBOL NOT FOUND: __dt__11stClassInfoFv
+>>> SYMBOL NOT FOUND: __ct__7stMeleeFPCcQ26Stages11srStageKind
+>>> SYMBOL NOT FOUND: __ct__11stClassInfoFv
+
+
+.init section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+
+
+.text section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000a8c 00000000 00000040  1 .text 	gr_garbagedump.o 
+  00000000 000018 00000000 00000040  4 GXFastCallDisplayList 	gr_garbagedump.o 
+  00000018 000124 00000018 00000058  4 create__13grGarbageDumpFiPCcPCc 	gr_garbagedump.o 
+  0000013c 000008 0000013c 0000017c  4 setMdlIndex__6GroundFi 	gr_garbagedump.o 
+  00000144 00005c 00000144 00000184  4 startup__13grGarbageDumpFP9gfArchiveUlQ211gfSceneRoot9LayerType 	gr_garbagedump.o 
+  000001a0 0003a4 000001a0 000001e0  4 update__13grGarbageDumpFf 	gr_garbagedump.o 
+  00000544 0000ec 00000544 00000584  4 dropTrash__13grGarbageDumpFv 	gr_garbagedump.o 
+  00000630 0001a8 00000630 00000670  4 receiveCollMsg_Wall__13grGarbageDumpFP12grCollStatusP16grCollisionJointb 	gr_garbagedump.o 
+  000007d8 000040 000007d8 00000818  4 __dt__Q215soKineticEnergy13AttributeFlagFv 	gr_garbagedump.o 
+  00000818 000024 00000818 00000858  4 isDamageStatus__13grGarbageDumpFi 	gr_garbagedump.o 
+  0000083c 00005c 0000083c 0000087c  4 checkTask__13grGarbageDumpFi 	gr_garbagedump.o 
+  00000898 0000ac 00000898 000008d8  4 checkTaskExist__13grGarbageDumpFi 	gr_garbagedump.o 
+  00000944 000044 00000944 00000984  4 appendTask__13grGarbageDumpFi 	gr_garbagedump.o 
+  00000988 000008 00000988 000009c8  4 setType__13grGarbageDumpFi 	gr_garbagedump.o 
+  00000990 000068 00000990 000009d0  4 __dt__13grGarbageDumpFv 	gr_garbagedump.o 
+  000009f8 000008 000009f8 00000a38  4 setGimmickData__9grGimmickFPv 	gr_garbagedump.o 
+  00000a00 000008 00000a00 00000a40  4 getGimmickData__9grGimmickFv 	gr_garbagedump.o 
+  00000a08 000008 00000a08 00000a48  4 getTransparencyFlag__9grGimmickFv 	gr_garbagedump.o 
+  00000a10 00001c 00000a10 00000a50  4 getModelCount__6GroundFv 	gr_garbagedump.o 
+  00000a2c 000008 00000a2c 00000a6c  4 setStageData__6GroundFPv 	gr_garbagedump.o 
+  00000a34 000008 00000a34 00000a74  4 getStageData__6GroundFv 	gr_garbagedump.o 
+  00000a3c 000004 00000a3c 00000a7c  4 initStageData__6GroundFv 	gr_garbagedump.o 
+  00000a40 000008 00000a40 00000a80  4 getMdlIndex__6GroundFv 	gr_garbagedump.o 
+  00000a48 00000c 00000a48 00000a88  4 isEnableCalcCollision__6GroundFv 	gr_garbagedump.o 
+  00000a54 000010 00000a54 00000a94  4 enableCalcCollision__6GroundFv 	gr_garbagedump.o 
+  00000a64 000010 00000a64 00000aa4  4 disableCalcCollision__6GroundFv 	gr_garbagedump.o 
+  00000a74 000004 00000a74 00000ab4  4 setInitializeFlag__6GroundFv 	gr_garbagedump.o 
+  00000a78 000004 00000a78 00000ab8  4 setInitializeInfo__6GroundFi 	gr_garbagedump.o 
+  00000a7c 000008 00000a7c 00000abc  4 getInitializeInfo__6GroundFi 	gr_garbagedump.o 
+  00000a84 000008 00000a84 00000ac4  4 adventureEventGetItem__6GroundFiP13stTriggerData 	gr_garbagedump.o 
+  00000a8c 0008ec 00000a8c 00000acc  1 .text 	gr_garbagedump_trash.o 
+  00000a8c 000018 00000a8c 00000acc  4 GXFastCallDisplayList 	gr_garbagedump_trash.o 
+  00000aa4 000118 00000aa4 00000ae4  4 create__18grGarbageDumpTrashFiPCcPCc 	gr_garbagedump_trash.o 
+  00000bbc 000058 00000bbc 00000bfc  4 startup__18grGarbageDumpTrashFP9gfArchiveUlQ211gfSceneRoot9LayerType 	gr_garbagedump_trash.o 
+  00000c14 000070 00000c14 00000c54  4 setType__18grGarbageDumpTrashFUcf 	gr_garbagedump_trash.o 
+  00000c84 000218 00000c84 00000cc4  4 setupAttack__18grGarbageDumpTrashFv 	gr_garbagedump_trash.o 
+  00000e9c 000334 00000e9c 00000edc  4 update__18grGarbageDumpTrashFf 	gr_garbagedump_trash.o 
+  000011d0 00008c 000011d0 00001210  4 launch__18grGarbageDumpTrashFv 	gr_garbagedump_trash.o 
+  0000125c 0000b4 0000125c 0000129c  4 playEffect__18grGarbageDumpTrashFv 	gr_garbagedump_trash.o 
+  00001310 000068 00001310 00001350  4 __dt__18grGarbageDumpTrashFv 	gr_garbagedump_trash.o 
+  00001378 000094 00001378 000013b8  1 .text 	rel.o 
+  00001378 000048 00001378 000013b8  4 _prolog 	rel.o 
+  000013c0 000048 000013c0 00001400  4 _epilog 	rel.o 
+  00001408 000004 00001408 00001448  4 _unresolved 	rel.o 
+  0000140c 000830 0000140c 0000144c  1 .text 	st_garbagedump.o 
+  0000140c 000018 0000140c 0000144c  4 GXFastCallDisplayList 	st_garbagedump.o 
+  00001424 00006c 00001424 00001464  4 create__13stGarbageDumpFv 	st_garbagedump.o 
+  00001490 000008 00001490 000014d0  4 loading__13stGarbageDumpFv 	st_garbagedump.o 
+  00001498 00031c 00001498 000014d8  4 createObj__13stGarbageDumpFv 	st_garbagedump.o 
+  000017b4 0000dc 000017b4 000017f4  4 createGround__13stGarbageDumpFiPCcPCc 	st_garbagedump.o 
+  00001890 0000b8 00001890 000018d0  4 createTower__13stGarbageDumpFiPCcPCci 	st_garbagedump.o 
+  00001948 000018 00001948 00001988  4 notifyEventInfoGo__13stGarbageDumpFv 	st_garbagedump.o 
+  00001960 000008 00001960 000019a0  4 isBamperVector__13stGarbageDumpFv 	st_garbagedump.o 
+  00001968 00000c 00001968 000019a8  4 getFinalTechniqColor__13stGarbageDumpFv 	st_garbagedump.o 
+  00001974 00006c 00001974 000019b4  4 __dt__13stGarbageDumpFv 	st_garbagedump.o 
+  000019e0 000008 000019e0 00001a20  4 getWind2ndOnlyData__7stMeleeFv 	st_garbagedump.o 
+  000019e8 000008 000019e8 00001a28  4 isReStartSamePoint__7stMeleeFv 	st_garbagedump.o 
+  000019f0 000008 000019f0 00001a30  4 getPokeTrainerPointNum__5StageFv 	st_garbagedump.o 
+  000019f8 000004 000019f8 00001a38  4 getPokeTrainerPointData__5StageFPii 	st_garbagedump.o 
+  000019fc 00000c 000019fc 00001a3c  4 getPokeTrainerPositionZ__5StageFv 	st_garbagedump.o 
+  00001a08 000008 00001a08 00001a48  4 getPokeTrainerDrawLayer__5StageFv 	st_garbagedump.o 
+  00001a10 000008 00001a10 00001a50  4 isAdventureStage__5StageFv 	st_garbagedump.o 
+  00001a18 000008 00001a18 00001a58  4 getAIRange__5StageFv 	st_garbagedump.o 
+  00001a20 000008 00001a20 00001a60  4 getDefaultLightSetIndex__5StageFv 	st_garbagedump.o 
+  00001a28 00001c 00001a28 00001a68  4 getScrollDir__5StageFP5Vec3f 	st_garbagedump.o 
+  00001a44 000004 00001a44 00001a84  4 appearanceFighterLocal__5StageFv 	st_garbagedump.o 
+  00001a48 000008 00001a48 00001a88  4 getBgmID__5StageCFv 	st_garbagedump.o 
+  00001a50 000008 00001a50 00001a90  4 getBgmID__5StageFv 	st_garbagedump.o 
+  00001a58 000008 00001a58 00001a98  4 getNowStepBgmID__5StageFv 	st_garbagedump.o 
+  00001a60 000008 00001a60 00001aa0  4 getBgmOptionID__5StageFv 	st_garbagedump.o 
+  00001a68 000008 00001a68 00001aa8  4 isBgmChange__5StageFv 	st_garbagedump.o 
+  00001a70 000014 00001a70 00001ab0  4 getBgmChangeID__5StageFPUlPf 	st_garbagedump.o 
+  00001a84 000010 00001a84 00001ac4  4 setBgmChange__5StageFfbUl 	st_garbagedump.o 
+  00001a94 00000c 00001a94 00001ad4  4 getBgmVolume__5StageFv 	st_garbagedump.o 
+  00001aa0 00000c 00001aa0 00001ae0  4 getBgmPlayOffsetFrame__5StageFv 	st_garbagedump.o 
+  00001aac 000008 00001aac 00001aec  4 isNextStepBgmEqualNowStepBgmFromFlag__5StageFv 	st_garbagedump.o 
+  00001ab4 000008 00001ab4 00001af4  4 setFrameRuleTime__5StageFf 	st_garbagedump.o 
+  00001abc 000008 00001abc 00001afc  4 getFrameRuleTime__5StageFv 	st_garbagedump.o 
+  00001ac4 000004 00001ac4 00001b04  4 notifyTimmingGameStart__5StageFv 	st_garbagedump.o 
+  00001ac8 000008 00001ac8 00001b08  4 isCameraLocked__5StageFv 	st_garbagedump.o 
+  00001ad0 000008 00001ad0 00001b10  4 isBossBattleMode__5StageFv 	st_garbagedump.o 
+  00001ad8 000008 00001ad8 00001b18  4 isSimpleBossBattleMode__5StageFv 	st_garbagedump.o 
+  00001ae0 000008 00001ae0 00001b20  4 helperStarWarp__5StageFv 	st_garbagedump.o 
+  00001ae8 000008 00001ae8 00001b28  4 initializeFighterAttackRatio__5StageFv 	st_garbagedump.o 
+  00001af0 000004 00001af0 00001b30  4 startFighterEvent__5StageFv 	st_garbagedump.o 
+  00001af4 000064 00001af4 00001b34  4 __sinit_\st_garbagedump_cpp 	st_garbagedump.o 
+  00001b58 000074 00001b58 00001b98  4 __dt__34stClassInfoImpl<2,13stGarbageDump>Fv 	st_garbagedump.o 
+  00001bcc 00006c 00001bcc 00001c0c  4 create__34stClassInfoImpl<2,13stGarbageDump>Fv 	st_garbagedump.o 
+  00001c38 000004 00001c38 00001c78  4 preload__34stClassInfoImpl<2,13stGarbageDump>Fv 	st_garbagedump.o 
+  00001c3c 000070 00001c3c 00001c7c  1 .text 	global_destructor_chain.o 
+  00001c3c 00001c 00001c3c 00001c7c  4 __register_global_object 	global_destructor_chain.o 
+  00001c58 000054 00001c58 00001c98  4 __destroy_global_chain 	global_destructor_chain.o 
+
+
+.ctors section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000000 00000000 00001cec  1 .ctors$00 	Linker Generated Symbol File 
+  00000000 000000 00000000 00001cec  4 _ctors 	Linker Generated Symbol File 
+  00000000 000004 00000000 00001cec  1 .ctors 	st_garbagedump.o 
+  00000004 000004 00000004 00001cf0  1 .ctors$99 	Linker Generated Symbol File 
+  00000004 000004 00000004 00001cf0  4 _ctors$99 	Linker Generated Symbol File 
+
+
+.dtors section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000000 00000000 00001cf4  1 .dtors$00 	Linker Generated Symbol File 
+  00000000 000000 00000000 00001cf4  4 _dtors 	Linker Generated Symbol File 
+  00000000 000004 00000000 00001cf4  1 .dtors$10 	global_destructor_chain.o 
+  00000000 000004 00000000 00001cf4  4 __destroy_global_chain_reference 	global_destructor_chain.o 
+  00000004 000004 00000004 00001cf8  1 .dtors$10 	Linker Generated Symbol File 
+  00000004 000004 00000004 00001cf8  4 __destroy_global_chain_reference 	Linker Generated Symbol File 
+  00000008 000004 00000008 00001cfc  1 .dtors$99 	Linker Generated Symbol File 
+  00000008 000004 00000008 00001cfc  4 _dtors$99 	Linker Generated Symbol File 
+
+
+.rodata section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000008 00000000 00001d00  1 .rodata 	gr_garbagedump.o 
+  00000000 000001 00000000 00001d00  4 nullptr 	gr_garbagedump.o 
+  00000004 000004 00000004 00001d04  4 @19102 	gr_garbagedump.o 
+  00000008 00002c 00000008 00001d08  1 .rodata 	gr_garbagedump_trash.o 
+  00000008 000000 00000008 00001d08    ...rodata.0 (entry of .rodata) 	gr_garbagedump_trash.o 
+  00000008 000001 00000008 00001d08  4 nullptr 	gr_garbagedump_trash.o 
+  0000000c 000004 0000000c 00001d0c  4 @19088 	gr_garbagedump_trash.o 
+  00000010 000004 00000010 00001d10  4 @19136 	gr_garbagedump_trash.o 
+  00000018 000008 00000018 00001d18  8 @19138 	gr_garbagedump_trash.o 
+  00000020 000004 00000020 00001d20  4 @19192 	gr_garbagedump_trash.o 
+  00000024 000004 00000024 00001d24  4 @19193 	gr_garbagedump_trash.o 
+  00000028 000008 00000028 00001d28  8 @19194 	gr_garbagedump_trash.o 
+  00000030 000004 00000030 00001d30  4 @19202 	gr_garbagedump_trash.o 
+  00000034 000004 00000038 00001d38  8 *fill*
+  00000038 000001 00000038 00001d38  1 .rodata 	rel.o 
+  00000038 000001 00000038 00001d38  4 nullptr 	rel.o 
+  00000039 000007 00000040 00001d40  8 *fill*
+  00000040 000014 00000040 00001d40  1 .rodata 	st_garbagedump.o 
+  00000040 000000 00000040 00001d40    ...rodata.0 (entry of .rodata) 	st_garbagedump.o 
+  00000040 000001 00000040 00001d40  4 nullptr 	st_garbagedump.o 
+  00000044 000004 00000044 00001d44  4 @19444 	st_garbagedump.o 
+  00000048 000004 00000048 00001d48  4 @19445 	st_garbagedump.o 
+  0000004c 000004 0000004c 00001d4c  4 @19446 	st_garbagedump.o 
+  00000050 000004 00000050 00001d50  4 @19506 	st_garbagedump.o 
+
+
+.data section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000b10 00000000 00001d58  1 .data 	gr_garbagedump.o 
+  00000000 000008 00000000 00001d58  8 @LOCAL@GetAnmPlayPolicy__Q24nw4r3g3dFQ34nw4r3g3d9AnmPolicy@policyTable 	gr_garbagedump.o 
+  00000008 000008 00000008 00001d60  8 @19359 	gr_garbagedump.o 
+  00000010 000114 00000010 00001d68  4 @19360 	gr_garbagedump.o 
+  00000128 000008 00000128 00001e80  8 __RTTI__7Fighter 	gr_garbagedump.o 
+  00000130 000015 00000130 00001e88  4 @19361 	gr_garbagedump.o 
+  00000148 00000c 00000148 00001ea0  4 @19362 	gr_garbagedump.o 
+  00000158 000008 00000158 00001eb0  8 __RTTI__20ftEntryEventObserver 	gr_garbagedump.o 
+  00000160 000026 00000160 00001eb8  4 @19363 	gr_garbagedump.o 
+  00000188 000008 00000188 00001ee0  8 __RTTI__39soEventObserver<20ftEntryEventObserver> 	gr_garbagedump.o 
+  00000190 0001e0 00000190 00001ee8  8 __vt__13grGarbageDump 	gr_garbagedump.o 
+  00000370 00000e 00000370 000020c8  4 @19364 	gr_garbagedump.o 
+  00000380 000034 00000380 000020d8  4 @19365 	gr_garbagedump.o 
+  000003b8 000008 000003b8 00002110  8 __RTTI__13grGarbageDump 	gr_garbagedump.o 
+  000003c0 000009 000003c0 00002118  4 @19366 	gr_garbagedump.o 
+  000003cc 00002c 000003cc 00002124  4 @19367 	gr_garbagedump.o 
+  000003f8 000008 000003f8 00002150  8 __RTTI__8grMadein 	gr_garbagedump.o 
+  00000400 00000e 00000400 00002158  4 @19368 	gr_garbagedump.o 
+  00000410 000024 00000410 00002168  4 @19369 	gr_garbagedump.o 
+  00000438 000008 00000438 00002190  8 __RTTI__13grSeqYakumono 	gr_garbagedump.o 
+  00000440 00000b 00000440 00002198  4 @19370 	gr_garbagedump.o 
+  0000044c 00001c 0000044c 000021a4  4 @19371 	gr_garbagedump.o 
+  00000468 000008 00000468 000021c0  8 __RTTI__10grYakumono 	gr_garbagedump.o 
+  00000470 00000a 00000470 000021c8  4 @19372 	gr_garbagedump.o 
+  0000047c 000014 0000047c 000021d4  4 @19373 	gr_garbagedump.o 
+  00000490 000008 00000490 000021e8  8 __RTTI__9grGimmick 	gr_garbagedump.o 
+  00000498 000007 00000498 000021f0  4 @19374 	gr_garbagedump.o 
+  000004a0 00000c 000004a0 000021f8  4 @19375 	gr_garbagedump.o 
+  000004b0 000008 000004b0 00002208  8 __RTTI__6Ground 	gr_garbagedump.o 
+  000004b8 00000c 000004b8 00002210  4 @19376 	gr_garbagedump.o 
+  000004c4 00002c 000004c4 0000221c  4 @19377 	gr_garbagedump.o 
+  000004f0 000008 000004f0 00002248  8 __RTTI__11StageObject 	gr_garbagedump.o 
+  000004f8 000014 000004f8 00002250  4 @19378 	gr_garbagedump.o 
+  0000050c 00000c 0000050c 00002264  4 @19379 	gr_garbagedump.o 
+  00000518 000008 00000518 00002270  8 __RTTI__19soTurnEventObserver 	gr_garbagedump.o 
+  00000520 000025 00000520 00002278  4 @19380 	gr_garbagedump.o 
+  00000548 000008 00000548 000022a0  8 __RTTI__38soEventObserver<19soTurnEventObserver> 	gr_garbagedump.o 
+  00000550 00001a 00000550 000022a8  4 @19381 	gr_garbagedump.o 
+  0000056c 00000c 0000056c 000022c4  4 @19382 	gr_garbagedump.o 
+  00000578 000008 00000578 000022d0  8 __RTTI__25soItemManageEventObserver 	gr_garbagedump.o 
+  00000580 00002b 00000580 000022d8  4 @19383 	gr_garbagedump.o 
+  000005b0 000008 000005b0 00002308  8 __RTTI__44soEventObserver<25soItemManageEventObserver> 	gr_garbagedump.o 
+  000005b8 000017 000005b8 00002310  4 @19384 	gr_garbagedump.o 
+  000005d0 00000c 000005d0 00002328  4 @19385 	gr_garbagedump.o 
+  000005e0 000008 000005e0 00002338  8 __RTTI__22soCaptureEventObserver 	gr_garbagedump.o 
+  000005e8 000028 000005e8 00002340  8 @19386 	gr_garbagedump.o 
+  00000610 000008 00000610 00002368  8 __RTTI__41soEventObserver<22soCaptureEventObserver> 	gr_garbagedump.o 
+  00000618 000014 00000618 00002370  4 @19387 	gr_garbagedump.o 
+  0000062c 00000c 0000062c 00002384  4 @19388 	gr_garbagedump.o 
+  00000638 000008 00000638 00002390  8 __RTTI__19soLinkEventObserver 	gr_garbagedump.o 
+  00000640 000025 00000640 00002398  4 @19389 	gr_garbagedump.o 
+  00000668 000008 00000668 000023c0  8 __RTTI__38soEventObserver<19soLinkEventObserver> 	gr_garbagedump.o 
+  00000670 000016 00000670 000023c8  4 @19390 	gr_garbagedump.o 
+  00000688 00000c 00000688 000023e0  4 @19391 	gr_garbagedump.o 
+  00000698 000008 00000698 000023f0  8 __RTTI__21soMotionEventObserver 	gr_garbagedump.o 
+  000006a0 000027 000006a0 000023f8  4 @19392 	gr_garbagedump.o 
+  000006c8 000008 000006c8 00002420  8 __RTTI__40soEventObserver<21soMotionEventObserver> 	gr_garbagedump.o 
+  000006d0 000016 000006d0 00002428  4 @19393 	gr_garbagedump.o 
+  000006e8 00000c 000006e8 00002440  4 @19394 	gr_garbagedump.o 
+  000006f8 000008 000006f8 00002450  8 __RTTI__21soDamageEventObserver 	gr_garbagedump.o 
+  00000700 000027 00000700 00002458  4 @19395 	gr_garbagedump.o 
+  00000728 000008 00000728 00002480  8 __RTTI__40soEventObserver<21soDamageEventObserver> 	gr_garbagedump.o 
+  00000730 00001f 00000730 00002488  4 @19396 	gr_garbagedump.o 
+  00000750 00000c 00000750 000024a8  4 @19397 	gr_garbagedump.o 
+  00000760 000008 00000760 000024b8  8 __RTTI__30soCollisionShieldEventObserver 	gr_garbagedump.o 
+  00000768 000030 00000768 000024c0  8 @19398 	gr_garbagedump.o 
+  00000798 000008 00000798 000024f0  8 __RTTI__49soEventObserver<30soCollisionShieldEventObserver> 	gr_garbagedump.o 
+  000007a0 000022 000007a0 000024f8  4 @19399 	gr_garbagedump.o 
+  000007c4 00000c 000007c4 0000251c  4 @19400 	gr_garbagedump.o 
+  000007d0 000008 000007d0 00002528  8 __RTTI__33soCollisionReflectorEventObserver 	gr_garbagedump.o 
+  000007d8 000033 000007d8 00002530  4 @19401 	gr_garbagedump.o 
+  00000810 000008 00000810 00002568  8 __RTTI__52soEventObserver<33soCollisionReflectorEventObserver> 	gr_garbagedump.o 
+  00000818 000021 00000818 00002570  4 @19402 	gr_garbagedump.o 
+  0000083c 00000c 0000083c 00002594  4 @19403 	gr_garbagedump.o 
+  00000848 000008 00000848 000025a0  8 __RTTI__32soCollisionAbsorberEventObserver 	gr_garbagedump.o 
+  00000850 000032 00000850 000025a8  4 @19404 	gr_garbagedump.o 
+  00000888 000008 00000888 000025e0  8 __RTTI__51soEventObserver<32soCollisionAbsorberEventObserver> 	gr_garbagedump.o 
+  00000890 00001f 00000890 000025e8  4 @19405 	gr_garbagedump.o 
+  000008b0 00000c 000008b0 00002608  4 @19406 	gr_garbagedump.o 
+  000008c0 000008 000008c0 00002618  8 __RTTI__30soCollisionSearchEventObserver 	gr_garbagedump.o 
+  000008c8 000030 000008c8 00002620  8 @19407 	gr_garbagedump.o 
+  000008f8 000008 000008f8 00002650  8 __RTTI__49soEventObserver<30soCollisionSearchEventObserver> 	gr_garbagedump.o 
+  00000900 00001c 00000900 00002658  4 @19408 	gr_garbagedump.o 
+  0000091c 00000c 0000091c 00002674  4 @19409 	gr_garbagedump.o 
+  00000928 000008 00000928 00002680  8 __RTTI__27soCollisionHitEventObserver 	gr_garbagedump.o 
+  00000930 00002d 00000930 00002688  4 @19410 	gr_garbagedump.o 
+  00000960 000008 00000960 000026b8  8 __RTTI__46soEventObserver<27soCollisionHitEventObserver> 	gr_garbagedump.o 
+  00000968 00001f 00000968 000026c0  4 @19411 	gr_garbagedump.o 
+  00000988 00000c 00000988 000026e0  4 @19412 	gr_garbagedump.o 
+  00000998 000008 00000998 000026f0  8 __RTTI__30soCollisionAttackEventObserver 	gr_garbagedump.o 
+  000009a0 000030 000009a0 000026f8  8 @19413 	gr_garbagedump.o 
+  000009d0 000008 000009d0 00002728  8 __RTTI__49soEventObserver<30soCollisionAttackEventObserver> 	gr_garbagedump.o 
+  000009d8 000019 000009d8 00002730  4 @19414 	gr_garbagedump.o 
+  000009f4 00000c 000009f4 0000274c  4 @19415 	gr_garbagedump.o 
+  00000a00 000008 00000a00 00002758  8 __RTTI__24soSituationEventObserver 	gr_garbagedump.o 
+  00000a08 00002a 00000a08 00002760  4 @19416 	gr_garbagedump.o 
+  00000a38 000008 00000a38 00002790  8 __RTTI__43soEventObserver<24soSituationEventObserver> 	gr_garbagedump.o 
+  00000a40 000016 00000a40 00002798  4 @19417 	gr_garbagedump.o 
+  00000a58 00000c 00000a58 000027b0  4 @19418 	gr_garbagedump.o 
+  00000a68 000008 00000a68 000027c0  8 __RTTI__21soStatusEventObserver 	gr_garbagedump.o 
+  00000a70 000027 00000a70 000027c8  4 @19419 	gr_garbagedump.o 
+  00000a98 000008 00000a98 000027f0  8 __RTTI__40soEventObserver<21soStatusEventObserver> 	gr_garbagedump.o 
+  00000aa0 000017 00000aa0 000027f8  4 @19420 	gr_garbagedump.o 
+  00000ab8 00000c 00000ab8 00002810  4 @19421 	gr_garbagedump.o 
+  00000ac8 000008 00000ac8 00002820  8 __RTTI__22soAnimCmdEventObserver 	gr_garbagedump.o 
+  00000ad0 000028 00000ad0 00002828  8 @19422 	gr_garbagedump.o 
+  00000af8 000008 00000af8 00002850  8 __RTTI__41soEventObserver<22soAnimCmdEventObserver> 	gr_garbagedump.o 
+  00000b00 000007 00000b00 00002858  4 @19423 	gr_garbagedump.o 
+  00000b08 000008 00000b08 00002860  8 __RTTI__6gfTask 	gr_garbagedump.o 
+  00000b10 0002ff 00000b10 00002868  1 .data 	gr_garbagedump_trash.o 
+  00000b10 000006 00000b10 00002868  4 @19137 	gr_garbagedump_trash.o 
+  00000b18 0001d8 00000b18 00002870  8 __vt__18grGarbageDumpTrash 	gr_garbagedump_trash.o 
+  00000cf0 000013 00000cf0 00002a48  4 @19221 	gr_garbagedump_trash.o 
+  00000d04 000034 00000d04 00002a5c  4 @19222 	gr_garbagedump_trash.o 
+  00000d38 000008 00000d38 00002a90  8 __RTTI__18grGarbageDumpTrash 	gr_garbagedump_trash.o 
+  00000d40 000009 00000d40 00002a98  4 @19223 	gr_garbagedump_trash.o 
+  00000d4c 00002c 00000d4c 00002aa4  4 @19224 	gr_garbagedump_trash.o 
+  00000d78 00000e 00000d78 00002ad0  4 @19225 	gr_garbagedump_trash.o 
+  00000d88 000024 00000d88 00002ae0  4 @19226 	gr_garbagedump_trash.o 
+  00000dac 00000b 00000dac 00002b04  4 @19227 	gr_garbagedump_trash.o 
+  00000db8 00001c 00000db8 00002b10  4 @19228 	gr_garbagedump_trash.o 
+  00000dd4 00000a 00000dd4 00002b2c  4 @19229 	gr_garbagedump_trash.o 
+  00000de0 000014 00000de0 00002b38  4 @19230 	gr_garbagedump_trash.o 
+  00000df4 000007 00000df4 00002b4c  4 @19231 	gr_garbagedump_trash.o 
+  00000dfc 00000c 00000dfc 00002b54  4 @19232 	gr_garbagedump_trash.o 
+  00000e08 000007 00000e08 00002b60  4 @19233 	gr_garbagedump_trash.o 
+  00000e0f 000001 00000e10 00002b68  8 *fill*
+  00000e10 0003c6 00000e10 00002b68  1 .data 	st_garbagedump.o 
+  00000e10 000001 00000e10 00002b68  4 @19439 	st_garbagedump.o 
+  00000e18 000010 00000e18 00002b70  8 @19440 	st_garbagedump.o 
+  00000e28 000014 00000e28 00002b80  4 @19441 	st_garbagedump.o 
+  00000e3c 000014 00000e3c 00002b94  4 @19442 	st_garbagedump.o 
+  00000e50 000013 00000e50 00002ba8  4 @19443 	st_garbagedump.o 
+  00000e64 00000e 00000e64 00002bbc  4 @19447 	st_garbagedump.o 
+  00000e74 000224 00000e74 00002bcc  4 __vt__13stGarbageDump 	st_garbagedump.o 
+  00001098 00000e 00001098 00002df0  4 @19510 	st_garbagedump.o 
+  000010a8 000024 000010a8 00002e00  4 @19511 	st_garbagedump.o 
+  000010d0 000008 000010d0 00002e28  8 __RTTI__13stGarbageDump 	st_garbagedump.o 
+  000010d8 000008 000010d8 00002e30  8 @19512 	st_garbagedump.o 
+  000010e0 00001c 000010e0 00002e38  4 @19513 	st_garbagedump.o 
+  00001100 000008 00001100 00002e58  8 __RTTI__7stMelee 	st_garbagedump.o 
+  00001108 000010 00001108 00002e60  8 @19514 	st_garbagedump.o 
+  00001118 000014 00001118 00002e70  4 @19515 	st_garbagedump.o 
+  00001130 000008 00001130 00002e88  8 __RTTI__15stCommonGimmick 	st_garbagedump.o 
+  00001138 000006 00001138 00002e90  4 @19516 	st_garbagedump.o 
+  00001140 00000c 00001140 00002e98  4 @19517 	st_garbagedump.o 
+  00001150 000008 00001150 00002ea8  8 __RTTI__5Stage 	st_garbagedump.o 
+  00001158 000007 00001158 00002eb0  4 @19518 	st_garbagedump.o 
+  00001160 000014 00001160 00002eb8  4 __vt__34stClassInfoImpl<2,13stGarbageDump> 	st_garbagedump.o 
+  00001174 000022 00001174 00002ecc  4 @19571 	st_garbagedump.o 
+  00001198 00000c 00001198 00002ef0  4 @19572 	st_garbagedump.o 
+  000011a8 000008 000011a8 00002f00  8 __RTTI__34stClassInfoImpl<2,13stGarbageDump> 	st_garbagedump.o 
+  000011b0 00000c 000011b0 00002f08  4 @19573 	st_garbagedump.o 
+  000011c0 000008 000011c0 00002f18  8 __RTTI__11stClassInfo 	st_garbagedump.o 
+  000011c8 00000e 000011c8 00002f20  4 @STRING@__ct__13stGarbageDumpFv 	st_garbagedump.o 
+
+
+.bss section layout
+  Starting        Virtual  File
+  address  Size   address  offset
+  ---------------------------------
+  00000000 000010 00000000 00002f30  1 .bss 	st_garbagedump.o 
+  00000000 00000c 00000000 00002f30  4 @19373 	st_garbagedump.o 
+  0000000c 000004 0000000c 00002f3c  4 classInfo 	st_garbagedump.o 
+  00000010 000004 00000010 00002f40  1 .bss 	global_destructor_chain.o 
+  00000010 000004 00000010 00002f40  4 __global_destructor_chain 	global_destructor_chain.o 
+
+
+Memory map:
+                       Starting Size     File
+                       address           Offset
+                 .init 00000000 00000000 00000040
+                 .text 00000000 00001cac 00000040
+                .ctors 00000000 00000008 00001cec
+                .dtors 00000000 0000000c 00001cf4
+               .rodata 00000000 00000054 00001d00
+                 .data 00000000 000011d8 00001d58
+                  .bss 00000000 00000014 00002f30
+      .PPC.EMB.apuinfo 00000000 00000000 0000c580
+                 .line          00000000 00002f30

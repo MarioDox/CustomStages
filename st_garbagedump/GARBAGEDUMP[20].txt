@@ -1,0 +1,514 @@
+towerHealthMin
+Default (Float): 2800 (0x452F0000)
+	/EndDescription
+0
+
+towerHealthMax
+Default (Float): 3200 (0x45480000)
+	/EndDescription
+0
+
+towerSideAreaLeft
+Default (Float): -92 (0xC2B80000)
+	/EndDescription
+0
+
+towerSideAreaRight
+Default (Float): 92 (0x42B80000)
+	/EndDescription
+0
+
+damageWindow
+Default (Float): 30 (0x41F00000)
+	/EndDescription
+0
+
+damageCooldown
+Default (Float): 30 (0x41F00000)
+	/EndDescription
+0
+
+shakeAnimDuration
+Default (Float): 30 (0x41F00000)
+	/EndDescription
+0
+
+shakeAnimPostDuration
+Default (Float): 90 (0x42B40000)
+	/EndDescription
+0
+
+damageMinSpeedRequirement
+Default (Float): 3 (0x40400000)
+	/EndDescription
+0
+
+damageImpactBase
+Default (Float): 300 (0x43960000)
+	/EndDescription
+0
+
+speedToDamageMult
+Default (Float): 380 (0x43BE0000)
+	/EndDescription
+0
+
+maxDrops
+Default (Integer): 3 (0x00000003)
+	/EndDescription
+1
+
+dropSpawnXLeft
+Default (Float): -70 (0xC28C0000)
+	/EndDescription
+0
+
+dropSpawnXRight
+Default (Float): 70 (0x428C0000)
+	/EndDescription
+0
+
+dropSpawnXRand
+Default (Float): 40 (0x42200000)
+	/EndDescription
+0
+
+dropSpawnY
+Default (Float): 250 (0x437A0000)
+	/EndDescription
+0
+
+trashSpawnDuration
+Default (Float): 15 (0x41700000)
+	/EndDescription
+0
+
+trashDropDuration
+Default (Float): 85 (0x42AA0000)
+	/EndDescription
+0
+
+trashHitboxAngle
+Default (Float): 75 (0x42960000)
+	/EndDescription
+0
+
+bath_power
+Float - Bath hitbox damage
+	/EndDescription
+0
+
+bath_KBG
+Float - Bath hitbox KBG
+	/EndDescription
+0
+
+bath_BKB
+Float - Bath hitbox BKB
+	/EndDescription
+0
+
+bath_hitsize
+Float - Bath hitbox size
+	/EndDescription
+0
+
+bath_hitOffsetX
+Float - Bath hitbox offset X
+	/EndDescription
+0
+
+bath_hitOffsetY
+Float - Bath hitbox offset Y
+	/EndDescription
+0
+
+bath_hitOffsetZ
+Float - Bath hitbox offset Z
+	/EndDescription
+0
+
+bath_sndLevel
+Integer - Bath hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+
+bath_sndAttr
+Integer - Bath hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+
+	/EndDescription
+1
+
+bath_GFXScaleMult
+Float - Bath GFX scale
+	/EndDescription
+0
+
+bath_impactSnd
+Hex - Bath impact sound Id
+	/EndDescription
+4
+
+car_power
+Float - Car hitbox damage
+	/EndDescription
+0
+ 
+car_KBG
+Float - Car hitbox KBG
+	/EndDescription
+0
+ 
+car_BKB
+Float - Car hitbox BKB
+	/EndDescription
+0
+ 
+car_hitsize
+Float - Car hitbox size
+	/EndDescription
+0
+ 
+car_hitOffsetX
+Float - Car hitbox offset X
+	/EndDescription
+0
+ 
+car_hitOffsetY
+Float - Car hitbox offset Y
+	/EndDescription
+0
+ 
+car_hitOffsetZ
+Float - Car hitbox offset Z
+	/EndDescription
+0
+ 
+car_sndLevel
+Integer - Car hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+car_sndAttr
+Integer - Car hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+car_GFXScaleMult
+Float - Car GFX scale
+	/EndDescription
+0
+ 
+car_impactSnd
+Hex - Car impact sound Id
+	/EndDescription
+4
+ 
+dustBox_power
+Float - Dust Box hitbox damage
+	/EndDescription
+0
+ 
+dustBox_KBG
+Float - Dust Box hitbox KBG
+	/EndDescription
+0
+ 
+dustBox_BKB
+Float - Dust Box hitbox BKB
+	/EndDescription
+0
+ 
+dustBox_hitsize
+Float - Dust Box hitbox size
+	/EndDescription
+0
+ 
+dustBox_hitOffsetX
+Float - Dust Box hitbox offset X
+	/EndDescription
+0
+ 
+dustBox_hitOffsetY
+Float - Dust Box hitbox offset Y
+	/EndDescription
+0
+ 
+dustBox_hitOffsetZ
+Float - Dust Box hitbox offset Z
+	/EndDescription
+0
+ 
+dustBox_sndLevel
+Integer - Dust Box hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+dustBox_sndAttr
+Integer - Dust Box hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+dustBox_GFXScaleMult
+Float - Dust Box GFX scale
+	/EndDescription
+0
+ 
+dustBox_impactSnd
+Hex - Dust Box impact sound Id
+	/EndDescription
+4
+ 
+metalBox_power
+Float - Metal Box hitbox damage
+	/EndDescription
+0
+ 
+metalBox_KBG
+Float - Metal Box hitbox KBG
+	/EndDescription
+0
+ 
+metalBox_BKB
+Float - Metal Box hitbox BKB
+	/EndDescription
+0
+ 
+metalBox_hitsize
+Float - Metal Box hitbox size
+	/EndDescription
+0
+ 
+metalBox_hitOffsetX
+Float - Metal Box hitbox offset X
+	/EndDescription
+0
+ 
+metalBox_hitOffsetY
+Float - Metal Box hitbox offset Y
+	/EndDescription
+0
+ 
+metalBox_hitOffsetZ
+Float - Metal Box hitbox offset Z
+	/EndDescription
+0
+ 
+metalBox_sndLevel
+Integer - Metal Box hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+metalBox_sndAttr
+Integer - Metal Box hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+metalBox_GFXScaleMult
+Float - Metal Box GFX scale
+	/EndDescription
+0
+ 
+metalBox_impactSnd
+Hex - Metal Box impact sound Id
+	/EndDescription
+4
+ 
+refridgerator_power
+Float - Refridgerator hitbox damage
+	/EndDescription
+0
+ 
+refridgerator_KBG
+Float - Refridgerator hitbox KBG
+	/EndDescription
+0
+ 
+refridgerator_BKB
+Float - Refridgerator hitbox BKB
+	/EndDescription
+0
+ 
+refridgerator_hitsize
+Float - Refridgerator hitbox size
+	/EndDescription
+0
+ 
+refridgerator_hitOffsetX
+Float - Refridgerator hitbox offset X
+	/EndDescription
+0
+ 
+refridgerator_hitOffsetY
+Float - Refridgerator hitbox offset Y
+	/EndDescription
+0
+ 
+refridgerator_hitOffsetZ
+Float - Refridgerator hitbox offset Z
+	/EndDescription
+0
+ 
+refridgerator_sndLevel
+Integer - Refridgerator hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+refridgerator_sndAttr
+Integer - Refridgerator hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+refridgerator_GFXScaleMult
+Float - Refridgerator GFX scale
+	/EndDescription
+0
+ 
+refridgerator_impactSnd
+Hex - Refridgerator impact sound Id
+	/EndDescription
+4
+ 
+telephoneBox_power
+Float - Telephone Box hitbox damage
+	/EndDescription
+0
+ 
+telephoneBox_KBG
+Float - Telephone Box hitbox KBG
+	/EndDescription
+0
+ 
+telephoneBox_BKB
+Float - Telephone Box hitbox BKB
+	/EndDescription
+0
+ 
+telephoneBox_hitsize
+Float - Telephone Box hitbox size
+	/EndDescription
+0
+ 
+telephoneBox_hitOffsetX
+Float - Telephone Box hitbox offset X
+	/EndDescription
+0
+ 
+telephoneBox_hitOffsetY
+Float - Telephone Box hitbox offset Y
+	/EndDescription
+0
+ 
+telephoneBox_hitOffsetZ
+Float - Telephone Box hitbox offset Z
+	/EndDescription
+0
+ 
+telephoneBox_sndLevel
+Integer - Telephone Box hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+telephoneBox_sndAttr
+Integer - Telephone Box hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+telephoneBox_GFXScaleMult
+Float - Telephone Box GFX scale
+	/EndDescription
+0
+ 
+telephoneBox_impactSnd
+Hex - Telephone Box impact sound Id
+	/EndDescription
+4
+ 
+truck_power
+Float - Truck hitbox damage
+	/EndDescription
+0
+ 
+truck_KBG
+Float - Truck hitbox KBG
+	/EndDescription
+0
+ 
+truck_BKB
+Float - Truck hitbox BKB
+	/EndDescription
+0
+ 
+truck_hitsize
+Float - Truck hitbox size
+	/EndDescription
+0
+ 
+truck_hitOffsetX
+Float - Truck hitbox offset X
+	/EndDescription
+0
+ 
+truck_hitOffsetY
+Float - Truck hitbox offset Y
+	/EndDescription
+0
+ 
+truck_hitOffsetZ
+Float - Truck hitbox offset Z
+	/EndDescription
+0
+ 
+truck_sndLevel
+Integer - Truck hitbox sound Level (0 = Small, 1 = Medium, 2 = Large)
+soCollisionAttackData::SoundLevel
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+	/EndDescription
+1
+ 
+truck_sndAttr
+Integer - Truck hitbox sound Type
+soCollisionAttackData::SoundAttribute
+https://github.com/Sammi-Husky/BrawlHeaders/blob/main/Brawl/Include/so/collision/so_collision_attack_part.h
+ 
+	/EndDescription
+1
+ 
+truck_GFXScaleMult
+Float - Truck GFX scale
+	/EndDescription
+0
+ 
+truck_impactSnd
+Hex - Truck impact sound Id
+	/EndDescription
+4

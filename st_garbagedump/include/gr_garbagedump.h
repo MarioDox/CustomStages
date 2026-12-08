@@ -1,7 +1,7 @@
 #pragma once
 
 #include "gr_garbagedump_trash.h"
-#include <gr/gr_yakumono.h>
+#include <gr/gr_madein.h>
 
 #define MAX_PLAYERS 7
 
@@ -11,8 +11,9 @@ enum towerState {
     DROPPING,
 };
 
-class grGarbageDump : public grYakumono {
+class grGarbageDump : public grMadein {
 protected:
+    snd3DGenerator sndGenerator;
     float health;
     float animTimer;
     int dropsCount;
@@ -22,10 +23,11 @@ protected:
     float damageWindow;
     float damageCooldown;
     towerState state;
+    bool isHit;
 public:
     grGarbageDumpTrash* trashList[7];
     bool isGo;
-    grGarbageDump(const char* taskName) : grYakumono(taskName)
+    grGarbageDump(const char* taskName) : grMadein(taskName)
     {
         health = 0.0;
         animTimer = 0.0;
@@ -37,7 +39,7 @@ public:
         state = IDLE;
         damageWindow = 0;
         damageCooldown = 0;
-
+        isHit = false;
     };
 
     virtual void startup(gfArchive* archive, u32 unk1, gfSceneRoot::LayerType layerType);
@@ -49,7 +51,6 @@ public:
     virtual int appendTask(int taskId);
     virtual void setType(int typeSet) {type = typeSet;};
     virtual void dropTrash();
-    virtual void playEffect();
 
     virtual ~grGarbageDump(){};
 

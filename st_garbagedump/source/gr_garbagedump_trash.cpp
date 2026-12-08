@@ -3,9 +3,8 @@
 #include <ec/ec_mgr.h>
 #include <gr/gr_madein.h>
 #include <mt/mt_prng.h>
-#include <nw4r/math/math_types.h>
-#include <hkmath/hkMath.h>
-using namespace nw4r;
+#include <ai/ai_mgr.h>
+#include <cm/cm_quake.h>
 
 grGarbageDumpTrash* grGarbageDumpTrash::create(int mdlIndex, const char* tgtNodeName, const char* taskName)
 {
@@ -28,74 +27,12 @@ void grGarbageDumpTrash::startup(gfArchive* archive, u32 unk1, gfSceneRoot::Laye
     endEntity();
 }
 
-void grGarbageDumpTrash::setType(u8 idx)
+void grGarbageDumpTrash::setType(u8 idx, float side)
 {
-    // temp, will replace with stdt
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
     type = idx;
-    if (type == 0) {                    //bath
-        data.power = 10;
-        data.reactionEffect = 30;
-        data.reactionAdd = 140;
-        data.size = 10;
-        data.nodeIndex = 0;
-        data.offset = Vec3f(0,4,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Large;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Kick;
-    } else if (type == 1) {             //car
-        data.power = 30;
-        data.reactionEffect = 60;
-        data.reactionAdd = 140;
-        data.size = 10;
-        data.nodeIndex = 4;
-        data.offset = Vec3f(-9,33,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Large;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Punch;
-    } else if (type == 2) {             //dust box
-        data.power = 10;
-        data.reactionEffect = 30;
-        data.reactionAdd = 120;
-        data.size = 15;
-        data.nodeIndex = 2;
-        data.offset = Vec3f(0,0,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Medium;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Kick;
-    } else if (type == 3) {             //metal box
-        data.power = 5;
-        data.reactionEffect = 0;
-        data.reactionAdd = 180;
-        data.size = 10;
-        data.nodeIndex = 2;
-        data.offset = Vec3f(0,0,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Small;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Kick;
-    } else if (type == 4) {             //fridge
-        data.power = 10;
-        data.reactionEffect = 70;
-        data.reactionAdd = 120;
-        data.size = 8;
-        data.nodeIndex = 3;
-        data.offset = Vec3f(-1,20,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Large;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Kick;
-    } else if (type == 5) {             //telephone box
-        data.power = 10;
-        data.reactionEffect = 70;
-        data.reactionAdd = 140;
-        data.size = 6;
-        data.nodeIndex = 2;
-        data.offset = Vec3f(20,2,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Medium;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Punch;
-    } else if (type == 6) {             //ambulance
-        data.power = 40;
-        data.reactionEffect = 20;
-        data.reactionAdd = 90;
-        data.size = 15;
-        data.nodeIndex = 4;
-        data.offset = Vec3f(40,0,0);
-        data.sndLevel = soCollisionAttackData::Sound_Level_Large;
-        data.sndAttr = soCollisionAttackData::Sound_Attribute_Punch;
-    }
+    spawnSide = side;
+    data = stageData->trashEntries[idx];
 }
 
 void grGarbageDumpTrash::setupAttack()
@@ -111,15 +48,15 @@ void grGarbageDumpTrash::setupAttack()
     overwriteAttackData->m_reactionEffect = data.reactionEffect;
     overwriteAttackData->m_reactionFix = 0;
     overwriteAttackData->m_reactionAdd = data.reactionAdd;
-    overwriteAttackData->m_vector = 90;
-    overwriteAttackData->m_soundLevel = data.sndLevel;
-    overwriteAttackData->m_soundAttribute = data.sndAttr;
+    overwriteAttackData->m_vector = stageData->trashHitboxAngle;
+    overwriteAttackData->m_soundLevel = (soCollisionAttackData::SoundLevel)data.sndLevel;
+    overwriteAttackData->m_soundAttribute = (soCollisionAttackData::SoundAttribute)data.sndAttr;
     overwriteAttackData->m_size = data.size;
-    overwriteAttackData->m_offsetPos = data.offset;
+    overwriteAttackData->m_offsetPos = Vec3f(data.offsetX,data.offsetY,data.offsetZ);
     overwriteAttackData->m_shapeType = soCollision::Shape_Capsule;
     overwriteAttackData->m_hitStopFrame = 1.0;
     overwriteAttackData->m_hitStopDelay = 1.0; //SDI mult
-    overwriteAttackData->m_nodeIndex = data.nodeIndex;
+    overwriteAttackData->m_nodeIndex = getNodeIndex(0,"hit0N");;
     overwriteAttackData->m_targetCategory = soCollision::CATEGORY_MASK_ALL;
 
     overwriteAttackData->m_targetSituationODD = true;
@@ -142,7 +79,11 @@ void grGarbageDumpTrash::setupAttack()
     overwriteAttackData->m_isDirect = false;
     overwriteAttackData->m_isInvalidInvincible = false;
     overwriteAttackData->m_isInvalidXlu = false;
-    overwriteAttackData->m_lrCheck = soCollisionAttackData::Lr_Check_Pos;
+    if (spawnSide == 1.0) {
+        overwriteAttackData->m_lrCheck = soCollisionAttackData::Lr_Check_F;
+    } else {
+        overwriteAttackData->m_lrCheck = soCollisionAttackData::Lr_Check_B;
+    }
     overwriteAttackData->m_isCatch = false;
     overwriteAttackData->m_noTeam = true;
     overwriteAttackData->m_noHitStop = false;
@@ -154,44 +95,68 @@ void grGarbageDumpTrash::setupAttack()
 
 void grGarbageDumpTrash::update(float deltaFrame)
 {
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
     grMadein::update(deltaFrame);
-
-    // decreasing our timer
     stateTimer -= deltaFrame;
     if (stateTimer < 0) {
         stateTimer = 0;
     }
-
-    // now we check our the state we're in
-    if (state == SPAWNING) {
+    Vec3f newPos = getPos();
+    Vec2f aiAreaMin = Vec2f(getPos().m_x-40,0);
+    Vec2f aiAreaMax = Vec2f(getPos().m_x+40,1800);
+    switch (state)
+    {
+    case SPAWNING:
         if (stateTimer == 0) {
             state = FALLING;
-            stateTimer = 50;
+            stateTimer = stageData->trashDropDuration;
             setVisibility(true);
             setupAttack();
             setSleepAttack(false);
+            dangerZone = g_aiMgr->setDangerZone(&aiAreaMin,&aiAreaMax,dangerZone,0,0);
         }
-    } else if (state == FALLING) {
-        Vec3f newPos = getPos();
-        newPos.m_y = 200*(stateTimer/50.0);
+        break;    
+    case FALLING:
+        newPos.m_y = stageData->dropSpawnY*(stateTimer/stageData->trashDropDuration);
         setPos(&newPos);
         if (stateTimer == 0) {
             state = END;
-            deleteAttackPoint();
-            setSleepAttack(true);
             setMotion(1);
             g_ecMgr->killEffect(fallGFX,0,0);
-            Vec3f newPos = getPos();
-            g_ecMgr->setEffect((EfID)0x530002,&newPos);
+            Vec3f newRot = Vec3f(0,0,0);
+            Vec3f newScale = Vec3f(1,1,1)*data.GFXScaleMult;
+            g_ecMgr->setEffect((EfID)0x480002,&newPos,&newRot,&newScale);
+            soundGenerator.setPos(&newPos);
+            soundGenerator.playSE((SndID)data.impactSnd,0,0,0);
+            Vec3f quakeOffset = Vec3f(0,1,0);
+            cmReqQuake(cmQuake::Amplitude_Large,&quakeOffset);
+            dangerZone = g_aiMgr->setDangerZone(&aiAreaMin,&aiAreaMax,dangerZone,0,0);
         }
-    } else {
-        Vec3f newPos = getPos();
+        break;
+    case END:
         newPos.m_y = 0;
         setPos(&newPos);
+        if (dangerZone != -1) {
+            g_aiMgr->delDangerZone(dangerZone);
+            dangerZone = -1;
+        }
+        if (hitboxTimer == 0) {
+            deleteAttackPoint();
+            setSleepAttack(true);
+        }
+        hitboxTimer-=deltaFrame;
+        if (hitboxTimer < 0.0) {
+            hitboxTimer = 0.0;
+        }
         if (isEndEntity()) {            // func for animation end
             state = OFF;
+            newPos.m_y = 1800;
+            setPos(&newPos);
             endEntity();
         }
+        break;
+    default:
+        break;
     }
 }
 
@@ -200,8 +165,18 @@ void grGarbageDumpTrash::launch()
     stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
     startEntity();
     setVisibility(false);
-    setSleepAttack(true);
     state = SPAWNING;
-    stateTimer = 15.0;
+    stateTimer = stageData->trashSpawnDuration;
+    hitboxTimer = 4;
     setMotion(0);
+    playEffect();
+}
+
+void grGarbageDumpTrash::playEffect()
+{
+    Vec3f newPos = Vec3f(0,0,0);
+    newPos.m_x = getPos().m_x;
+    Vec3f newRot = Vec3f(0,0,0);
+    Vec3f newScale = Vec3f(1,1,1)*data.GFXScaleMult;
+    fallGFX = g_ecMgr->setEffect((EfID)0x480001,&newPos,&newRot,&newScale);
 }

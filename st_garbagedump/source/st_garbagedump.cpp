@@ -30,7 +30,7 @@ void stGarbageDump::createObj()
         grGarbageDumpTrash* trash = grGarbageDumpTrash::create(3+i, "", "grGarbageDumpTrash");
         addGround(trash);
         trash->setStageData(m_stageData);
-        trash->setType(i);
+        trash->setType(i,-1);
         trash->startup(m_fileData, 0, gfSceneRoot::Layer_Ground);
         tower[0]->trashList[i] = trash;
     }
@@ -38,7 +38,7 @@ void stGarbageDump::createObj()
         grGarbageDumpTrash* trash = grGarbageDumpTrash::create(3+i, "", "grGarbageDumpTrash");
         addGround(trash);
         trash->setStageData(m_stageData);
-        trash->setType(i);
+        trash->setType(i,1.0);
         trash->startup(m_fileData, 0, gfSceneRoot::Layer_Ground);
         tower[1]->trashList[i] = trash;
     }
@@ -57,7 +57,6 @@ void stGarbageDump::createObj()
     }
     ambientSFX = playSeBasic((SndID)snd_ambient,0.0);
     createWind2ndOnly();
-    m_wind2ndTrigger->setAreaSleep(true);
     loadStageAttrParam(m_fileData, 0x1E);
     nw4r::g3d::ResFileData* scnData = static_cast<nw4r::g3d::ResFileData*>(m_fileData->getData(Data_Type_Scene, 0, 0xfffe));
     registScnAnim(scnData, 0);
@@ -82,6 +81,7 @@ grGarbageDump* stGarbageDump::createTower(int mdlIndex, const char* tgtNodeName,
     grGarbageDump* ground = grGarbageDump::create(mdlIndex,tgtNodeName,taskName);
     if (ground != NULL) {
         addGround(ground);
+        ground->setStageData(m_stageData);
         ground->setType(typeSet);
         ground->startup(m_fileData, 0, gfSceneRoot::Layer_Ground);
     }

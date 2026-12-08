@@ -1,9 +1,7 @@
 #include "gr_garbagedump.h"
+#include "st_garbagedump_data.h"
 #include <ft/ft_manager.h>
 #include <mt/mt_prng.h>
-
-#define maxHp 3200
-#define minHp 2400
 
 grGarbageDump* grGarbageDump::create(int mdlIndex, const char* tgtNodeName, const char* taskName)
 {
@@ -11,18 +9,22 @@ grGarbageDump* grGarbageDump::create(int mdlIndex, const char* tgtNodeName, cons
     ground->setupMelee();
     ground->setMdlIndex(mdlIndex);
     ground->setTgtNode(tgtNodeName);
+    ground->makeCalcuCallback(1, Heaps::StageInstance);
+    ground->setCalcuCallbackRoot(7);
 
     return ground;
 }
 
 void grGarbageDump::startup(gfArchive* archive, u32 unk1, gfSceneRoot::LayerType layerType)
 {
-    grYakumono::startup(archive, unk1, layerType);
-    health = minHp+(randf()*(maxHp-minHp));
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
+    grMadein::startup(archive, unk1, layerType);
+    health += stageData->towerHealthMin+(randf()*(stageData->towerHealthMax-stageData->towerHealthMin));
 }
 
 void grGarbageDump::update(float deltaFrame)
 {
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
     if (!isGo) { return; }
     grGimmick::update(deltaFrame);
     for (int i=0;i<MAX_PLAYERS*2;i++) {
@@ -33,9 +35,12 @@ void grGarbageDump::update(float deltaFrame)
         Fighter* fighter = dynamic_cast<Fighter*>(gfTask::getTask(impactedTaskIds[i]));
         if (fighter == NULL) { continue; }
         float posX = fighter->m_moduleAccesser->getPostureModule().getPos().m_x;
-        if ((type == 0 && posX > -84.25) || (type == 1 && posX < 89.11328)) {
+        if ((type == 0 && posX > stageData->towerSideAreaLeft) || (type == 1 && posX < stageData->towerSideAreaRight)) {
             impactedTaskIds[i] = NULL;
         }
+    }
+    if (isHit && isEndEntity()) {
+        isHit = false;
     }
     animTimer-= deltaFrame;
     if (animTimer < 0) {
@@ -47,8 +52,8 @@ void grGarbageDump::update(float deltaFrame)
     }
     health-= deltaFrame;
     while (health <= 0) {
-        health = minHp+(randf()*(maxHp-minHp));
-        if (dropsCount < 3) {
+        health += stageData->towerHealthMin+(randf()*(stageData->towerHealthMax-stageData->towerHealthMin));
+        if (dropsCount < stageData->maxDrops) {
             dropsCount += 1;
         }
     }
@@ -59,13 +64,21 @@ void grGarbageDump::update(float deltaFrame)
         if (damageCooldown < 0) {
             damageCooldown = 0;
         }
-        if (dropsCount > 0) {
-            changeNodeAnim(1,0);
-            animTimer = 30.0;
+        if (dropsCount > 0 && !isHit) {
+            setMotion(2);
+            animTimer = stageData->shakeAnimDuration;
             state = SHAKING;
-            damageWindow = 30;
-            damageCooldown = 60;
-            playEffect();
+            damageWindow = stageData->damageWindow;
+            damageCooldown = stageData->damageCooldown;
+            Vec3f newPos = Vec3f(0,0,0);
+            if (type == 0) {
+                newPos.m_x = stageData->towerSideAreaLeft;
+            } else {
+                newPos.m_x = stageData->towerSideAreaRight;
+            }
+            sndGenerator.setPos(&newPos);
+            int soundId = snd_quake+randi(2);
+            sndGenerator.playSE((SndID)soundId,0,0,0);
         }
         break;
     case SHAKING:
@@ -73,23 +86,24 @@ void grGarbageDump::update(float deltaFrame)
             dropsCount -= 1;
             dropTrash();
             if (dropsCount > 0) {
-                state = SHAKING;
-                animTimer = 30.0;
+                if (!isHit) {
+                    state = SHAKING;
+                    animTimer = stageData->shakeAnimDuration;
+                }
             } else {
                 state = DROPPING;
-                animTimer = 90.0;
+                animTimer = stageData->shakeAnimPostDuration;
                 g_ecMgr->killEffect(fallGFX,0,0);
             }
         }
         break;
     case DROPPING:
-        if (dropsCount > 0) {
-            animTimer = 30.0;
+        if (dropsCount > 0 && !isHit) {
+            animTimer = stageData->shakeAnimDuration;
             state = SHAKING;
-            playEffect();
         }
         if (animTimer == 0) {
-            changeNodeAnim(0,0);
+            setMotion(0);
             state = IDLE;
         }
         break;
@@ -98,24 +112,14 @@ void grGarbageDump::update(float deltaFrame)
     }
 }
 
-void grGarbageDump::playEffect()
-{
-    Vec3f newPos = Vec3f(0,150,0);
-    if (type == 0) {
-        newPos.m_x = -88.25+40;
-    } else {
-        newPos.m_x = 93.11328-40;
-    }
-    fallGFX = g_ecMgr->setEffect((EfID)0x530001,&newPos);
-}
-
 void grGarbageDump::dropTrash()
 {
-    Vec3f spawnPos = Vec3f(0,200,0);
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
+    Vec3f spawnPos = Vec3f(0,stageData->dropSpawnY,0);
     if (type == 0) {
-        spawnPos.m_x = -88.25+20+(randf()*40);
+        spawnPos.m_x = stageData->dropSpawnXLeft+(randf()*stageData->dropSpawnXRand);
     } else {
-        spawnPos.m_x = 93.11328-20-(randf()*40);
+        spawnPos.m_x = stageData->dropSpawnXRight-(randf()*stageData->dropSpawnXRand);
     }
     int loopCount = 0;
     while (loopCount < 7)
@@ -135,6 +139,7 @@ void grGarbageDump::dropTrash()
 
 void grGarbageDump::receiveCollMsg_Wall(grCollStatus* collStatus, grCollisionJoint* collisionJoint, bool isLeft)
 {
+    stGarbageDumpData* stageData = (stGarbageDumpData*)m_stageData;
     if ((damageCooldown > 0 && damageWindow <= 0)) { return; }
     Fighter* fighter = dynamic_cast<Fighter*>(gfTask::getTask(collStatus->m_taskId));
     if (fighter == NULL) { return; }
@@ -143,11 +148,14 @@ void grGarbageDump::receiveCollMsg_Wall(grCollStatus* collStatus, grCollisionJoi
     soPostureModuleImpl& postureModule = (soPostureModuleImpl&)fighter->m_moduleAccesser->getPostureModule();
     soKineticModuleImpl& kineticModule = (soKineticModuleImpl&)fighter->m_moduleAccesser->getKineticModule();
     Vec3f speed = kineticModule.getSumSpeed3f(soKineticEnergy::ATTRIBUTE_MASK_ALL);
-    float totalSpeed = (fabsf(speed.m_x) + fabsf(speed.m_y) + fabsf(speed.m_z))*400;
-    if (isDamageStatus(statusModule.m_statusKind)) {
-        health -= 220+totalSpeed;
+    float totalSpeed = (fabsf(speed.m_x) + fabsf(speed.m_y) + fabsf(speed.m_z));
+    if (isDamageStatus(statusModule.m_statusKind) && totalSpeed >= stageData->damageMinSpeedRequirement) {
+        health -= stageData->damageImpactBase+totalSpeed*stageData->speedToDamageMult;
         appendTask(collStatus->m_taskId);
-        OSReport("damage dealt %f\n",totalSpeed);
+        if (state == IDLE) {
+            setMotion(1);
+            isHit = true;
+        }
     }
 }
 
